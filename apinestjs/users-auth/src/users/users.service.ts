@@ -22,7 +22,8 @@ export class UsersService {
   update(id: string, updateUserDto: UpdateUserDto) {
     return this.prisma.user.update({
       where: { id },
-      data: updateUserDto});
+      data: updateUserDto,
+    });
   }
 
   remove(id: string) {

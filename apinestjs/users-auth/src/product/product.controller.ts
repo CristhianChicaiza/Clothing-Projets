@@ -3,7 +3,7 @@ import { ProductService } from './product.service';
 import { ApiTags } from '@nestjs/swagger';
 import { CreateProductDto } from './dto/create-product.dto';
 
-@Controller('product') 
+@Controller('product')
 @ApiTags('Product')
 export class ProductController {
   constructor(private readonly ProductService: ProductService) {}
@@ -19,5 +19,5 @@ export class ProductController {
   @Delete(':id')
   remove(@Param('id') id: string) {
     return this.ProductService.remove(id);
-    }
+  }
 }

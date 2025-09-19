@@ -12,7 +12,7 @@ import { PrismaModule } from 'src/prisma/prisma.module';
     JwtModule.register({
       secret: 'qwerty',
       signOptions: { expiresIn: '1h' },
-    }), 
-  ]
+    }),
+  ],
 })
 export class AuthModule {}

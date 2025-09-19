@@ -1,10 +1,4 @@
-import {
-  Body,
-  Controller,
-  HttpStatus,
-  HttpException,
-  Post,
-} from '@nestjs/common';
+import { Body, Controller, HttpStatus, HttpException, Post } from '@nestjs/common';
 import { LoginDto } from './dto/login.dto';
 import { AuthService } from './auth.service';
 
@@ -23,4 +17,3 @@ export class AuthController {
     return userToken;
   }
 }
-

@@ -8,9 +8,9 @@ export class ProductService {
   constructor(private prisma: PrismaService) {}
 
   create(createProductDto: CreateProductDto) {
-    return this.prisma.product.create({ data: createProductDto});
+    return this.prisma.product.create({ data: createProductDto });
   }
- 
+
   findAll() {
     return this.prisma.product.findMany();
   }
@@ -22,7 +22,8 @@ export class ProductService {
   update(id: string, updateProductDto: UpdateProductDto) {
     return this.prisma.user.update({
       where: { id },
-      data: updateProductDto});
+      data: updateProductDto,
+    });
   }
 
   remove(id: string) {

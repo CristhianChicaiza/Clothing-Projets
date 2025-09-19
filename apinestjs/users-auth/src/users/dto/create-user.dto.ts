@@ -5,12 +5,12 @@ export class CreateUserDto {
   email: string;
   @ApiProperty({ required: false })
   telephono?: string;
-  @ApiProperty({ required: true }) 
+  @ApiProperty({ required: true })
   firstName: string;
   @ApiProperty({ required: false })
   lastName?: string;
   @ApiProperty({ required: true })
   password: string;
-  @ApiProperty({ required: false, default: 'USER'})
+  @ApiProperty({ required: false, default: 'USER' })
   role?: Role = 'USER';
 }
