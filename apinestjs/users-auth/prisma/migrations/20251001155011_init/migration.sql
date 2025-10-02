@@ -8,9 +8,8 @@ CREATE TYPE "public"."Role" AS ENUM ('USER', 'ADMIN');
 CREATE TABLE "public"."User" (
     "id" TEXT NOT NULL,
     "email" TEXT NOT NULL,
-    "telephono" TEXT,
-    "firstName" TEXT NOT NULL,
     "lastName" TEXT,
+    "firstName" TEXT NOT NULL,
     "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
     "updatedAt" TIMESTAMP(3) NOT NULL,
     "password" TEXT,

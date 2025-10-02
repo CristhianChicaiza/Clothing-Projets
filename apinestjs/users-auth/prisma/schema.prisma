@@ -10,9 +10,8 @@ datasource db {
 model User {
   id        String   @id @default(uuid())
   email     String   @unique
-  telephono      String?
-  firstName     String
-  lastName      String?  
+  firstName      String? 
+  surName     String?
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
   password String?

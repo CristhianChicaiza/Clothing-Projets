@@ -3,12 +3,10 @@ import { Role } from '@prisma/client';
 export class CreateUserDto {
   @ApiProperty({ required: true })
   email: string;
-  @ApiProperty({ required: false })
-  telephono?: string;
   @ApiProperty({ required: true })
   firstName: string;
   @ApiProperty({ required: false })
-  lastName?: string;
+  surName: string;
   @ApiProperty({ required: true })
   password: string;
   @ApiProperty({ required: false, default: 'USER' })

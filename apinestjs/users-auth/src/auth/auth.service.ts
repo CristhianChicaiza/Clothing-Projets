@@ -16,7 +16,7 @@ export class AuthService {
     });
 
     if (!foundUser) return null;
-    if (foundUser.p assword === user.password) {
+    if (foundUser.password === user.password) {
       return this.jwtService.sign({
         email: foundUser.email,
         role: foundUser.role,
